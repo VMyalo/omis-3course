@@ -1,3 +1,7 @@
+## Ссылка на диаграммы по которым эта штука проектировалась:
+
+https://docs.google.com/document/d/12D_l4tCfoSAQ1hB8wWCPGZxgsxIaqP0gqmXmJDN53qQ/edit?tab=t.0#heading=h.yiuontphg924
+
 # Интерактивная образовательная платформа (ОМИС, лабораторная 2)
 
 Двухсервисное приложение: **FastAPI + SQLite** на бэкенде и **React + TypeScript** на фронтенде.
